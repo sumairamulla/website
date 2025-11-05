@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development Basics Course</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f9fc;
+            color: #333;
+        }
+        header {
+            background-color: #0078d7;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            color: #0078d7;
+        }
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+        .module {
+            background-color: white;
+            margin: 15px 0;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        .registration {
+            background-color: #e6f0ff;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        form {
+            display: grid;
+            gap: 15px;
+            max-width: 400px;
+            margin: auto;
+        }
+        input, textarea, button {
+            padding: 10px;
+            font-size: 1rem;
+        }
+        button {
+            background-color: #0078d7;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #005ea8;
+        }
+        footer {
+            background-color: #333;
+            color: #ddd;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Web Development Basics</h1>
+        <p>Learn how to build your first website from scratch!</p>
+    </header>
+
+    <section id="objectives">
+        <h2>Course Objectives</h2>
+        <ul>
+            <li>Understand the fundamentals of web development and how the internet works.</li>
+            <li>Learn HTML, CSS, and basic JavaScript to create interactive web pages.</li>
+            <li>Build and publish a simple website using best practices.</li>
+            <li>Gain confidence to continue exploring web technologies.</li>
+        </ul>
+    </section>
+
+    <section id="modules">
+        <h2>Course Modules</h2>
+
+        <div class="module">
+            <h3>Module 1: Introduction to the Web</h3>
+            <p>Understand how websites work, client-server interaction, and the structure of a web page.</p>
+        </div>
+
+        <div class="module">
+            <h3>Module 2: HTML Basics</h3>
+            <p>Learn how to structure content using HTML tags, links, images, and tables.</p>
+        </div>
+
+        <div class="module">
+            <h3>Module 3: CSS Styling</h3>
+            <p>Discover how to make your website look great with CSS colors, layouts, and fonts.</p>
+        </div>
+
+        <div class="module">
+            <h3>Module 4: Introduction to JavaScript</h3>
+            <p>Get started with JavaScript to add interactivity and dynamic behavior to your site.</p>
+        </div>
+
+        <div class="module">
+            <h3>Module 5: Building & Publishing Your Website</h3>
+            <p>Put everything together, create a final project, and publish it online.</p>
+        </div>
+    </section>
+
+    <section id="registration" class="registration">
+        <h2>Register for the Course</h2>
+        <p>Fill out the form below to join the next session.</p>
+
+        <form>
+            <input type="text" name="name" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+            <textarea name="message" rows="4" placeholder="Why are you interested in this course?" required></textarea>
+            <button type="submit">Register Now</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Web Development Basics | Instructor: Jane Doe</p>
+        <p>Email: instructor@example.com</p>
+    </footer>
+
+</body>
+</html>
